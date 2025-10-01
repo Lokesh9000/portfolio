@@ -1,0 +1,142 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ede9fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c4b5fd;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1f2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#111827;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="formGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="buttonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGrad)"/>
+  
+  <!-- Computer Monitor -->
+  <rect x="120" y="80" width="160" height="120" fill="#374151" rx="8"/>
+  <rect x="130" y="90" width="140" height="90" fill="url(#screenGrad)" rx="5"/>
+  
+  <!-- Monitor Stand -->
+  <rect x="185" y="200" width="30" height="20" fill="#6b7280" rx="3"/>
+  <rect x="160" y="220" width="80" height="8" fill="#9ca3af" rx="4"/>
+  
+  <!-- Fee Calculation Form on Screen -->
+  <rect x="140" y="100" width="120" height="70" fill="url(#formGrad)" rx="3"/>
+  
+  <!-- Form Header -->
+  <rect x="145" y="105" width="110" height="15" fill="url(#buttonGrad)" rx="2"/>
+  <text x="200" y="115" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">Fee Calculator</text>
+  
+  <!-- Form Fields -->
+  <rect x="150" y="125" width="100" height="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5" rx="1"/>
+  <text x="152" y="130" fill="#6b7280" font-family="Arial, sans-serif" font-size="6">Student Name</text>
+  
+  <rect x="150" y="138" width="100" height="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5" rx="1"/>
+  <text x="152" y="143" fill="#6b7280" font-family="Arial, sans-serif" font-size="6">Course: Computer Science</text>
+  
+  <rect x="150" y="151" width="45" height="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5" rx="1"/>
+  <text x="152" y="156" fill="#6b7280" font-family="Arial, sans-serif" font-size="6">Semester: 3</text>
+  
+  <rect x="200" y="151" width="50" height="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.5" rx="1"/>
+  <text x="202" y="156" fill="#6b7280" font-family="Arial, sans-serif" font-size="6">Year: 2024</text>
+  
+  <!-- Calculate Button -->
+  <rect x="175" y="162" width="50" height="6" fill="url(#buttonGrad)" rx="3"/>
+  <text x="200" y="166" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="5" font-weight="bold">CALCULATE</text>
+  
+  <!-- Calculator on Desk -->
+  <rect x="50" y="150" width="60" height="80" fill="#1f2937" rx="5"/>
+  <rect x="55" y="155" width="50" height="20" fill="#111827" rx="2"/>
+  <text x="80" y="168" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="10">₹45,000</text>
+  
+  <!-- Calculator Buttons Grid -->
+  <rect x="58" y="180" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="68" y="180" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="78" y="180" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="88" y="180" width="8" height="8" fill="#ef4444" rx="1"/>
+  
+  <rect x="58" y="190" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="68" y="190" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="78" y="190" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="88" y="190" width="8" height="8" fill="#3b82f6" rx="1"/>
+  
+  <rect x="58" y="200" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="68" y="200" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="78" y="200" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="88" y="200" width="8" height="8" fill="#10b981" rx="1"/>
+  
+  <rect x="58" y="210" width="18" height="8" fill="#f59e0b" rx="1"/>
+  <rect x="78" y="210" width="8" height="8" fill="#374151" rx="1"/>
+  <rect x="88" y="210" width="8" height="8" fill="#10b981" rx="1"/>
+  
+  <!-- Fee Breakdown Paper -->
+  <rect x="300" y="120" width="80" height="100" fill="white" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <rect x="305" y="125" width="70" height="12" fill="#8b5cf6" rx="2"/>
+  <text x="340" y="133" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">Fee Structure</text>
+  
+  <!-- Fee Items -->
+  <text x="310" y="148" fill="#374151" font-family="Arial, sans-serif" font-size="7">Tuition Fee:</text>
+  <text x="365" y="148" fill="#374151" font-family="Arial, sans-serif" font-size="7">₹35,000</text>
+  
+  <text x="310" y="158" fill="#374151" font-family="Arial, sans-serif" font-size="7">Lab Fee:</text>
+  <text x="365" y="158" fill="#374151" font-family="Arial, sans-serif" font-size="7">₹5,000</text>
+  
+  <text x="310" y="168" fill="#374151" font-family="Arial, sans-serif" font-size="7">Library Fee:</text>
+  <text x="365" y="168" fill="#374151" font-family="Arial, sans-serif" font-size="7">₹2,000</text>
+  
+  <text x="310" y="178" fill="#374151" font-family="Arial, sans-serif" font-size="7">Sports Fee:</text>
+  <text x="365" y="178" fill="#374151" font-family="Arial, sans-serif" font-size="7">₹1,500</text>
+  
+  <text x="310" y="188" fill="#374151" font-family="Arial, sans-serif" font-size="7">Exam Fee:</text>
+  <text x="365" y="188" fill="#374151" font-family="Arial, sans-serif" font-size="7">₹1,500</text>
+  
+  <!-- Total Line -->
+  <line x1="310" y1="195" x2="370" y2="195" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="310" y="205" fill="#1f2937" font-family="Arial, sans-serif" font-size="8" font-weight="bold">Total:</text>
+  <text x="365" y="205" fill="#1f2937" font-family="Arial, sans-serif" font-size="8" font-weight="bold">₹45,000</text>
+  
+  <!-- Mathematical Symbols -->
+  <text x="30" y="100" fill="#8b5cf6" font-family="Arial, sans-serif" font-size="20" font-weight="bold">+</text>
+  <text x="30" y="130" fill="#8b5cf6" font-family="Arial, sans-serif" font-size="20" font-weight="bold">=</text>
+  <text x="350" y="80" fill="#8b5cf6" font-family="Arial, sans-serif" font-size="18" font-weight="bold">∑</text>
+  
+  <!-- Books Stack -->
+  <rect x="20" y="200" width="40" height="8" fill="#3b82f6" rx="2"/>
+  <rect x="22" y="192" width="36" height="8" fill="#10b981" rx="2"/>
+  <rect x="24" y="184" width="32" height="8" fill="#ef4444" rx="2"/>
+  
+  <!-- Graduation Cap -->
+  <polygon points="340,50 360,45 380,50 360,55" fill="#1f2937"/>
+  <rect x="355" y="50" width="10" height="15" fill="#1f2937"/>
+  <circle cx="360" cy="65" r="2" fill="#f59e0b"/>
+  
+  <!-- Money/Currency Symbols -->
+  <text x="280" y="50" fill="#10b981" font-family="Arial, sans-serif" font-size="16" font-weight="bold">₹</text>
+  <text x="20" y="50" fill="#10b981" font-family="Arial, sans-serif" font-size="14" font-weight="bold">$</text>
+  <text x="370" y="250" fill="#10b981" font-family="Arial, sans-serif" font-size="12" font-weight="bold">€</text>
+  
+  <!-- Progress Bar -->
+  <rect x="150" y="250" width="100" height="8" fill="#e5e7eb" rx="4"/>
+  <rect x="150" y="250" width="75" height="8" fill="#8b5cf6" rx="4">
+    <animate attributeName="width" values="0;75;0" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="200" y="245" text-anchor="middle" fill="#6b7280" font-family="Arial, sans-serif" font-size="8">Calculating...</text>
+  
+  <!-- Floating Numbers -->
+  <text x="100" y="80" fill="#8b5cf6" font-family="Arial, sans-serif" font-size="12" opacity="0.6">45000</text>
+  <text x="320" y="100" fill="#10b981" font-family="Arial, sans-serif" font-size="10" opacity="0.6">35000</text>
+  <text x="80" y="120" fill="#ef4444" font-family="Arial, sans-serif" font-size="8" opacity="0.6">5000</text>
+  
+  <!-- Checkmark -->
+  <circle cx="250" cy="50" r="12" fill="#10b981"/>
+  <path d="M245 50 L248 53 L255 46" stroke="white" stroke-width="2" fill="none"/>
+</svg>

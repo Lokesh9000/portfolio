@@ -1,0 +1,111 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="serverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#374151;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1f2937;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="deviceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGrad)"/>
+  
+  <!-- Central Server -->
+  <rect x="170" y="120" width="60" height="80" fill="url(#serverGrad)" rx="8"/>
+  <rect x="175" y="125" width="50" height="8" fill="#10b981" rx="2"/>
+  <rect x="175" y="138" width="50" height="8" fill="#3b82f6" rx="2"/>
+  <rect x="175" y="151" width="50" height="8" fill="#f59e0b" rx="2"/>
+  <rect x="175" y="164" width="50" height="8" fill="#ef4444" rx="2"/>
+  <rect x="175" y="177" width="50" height="8" fill="#8b5cf6" rx="2"/>
+  
+  <!-- Server Glow -->
+  <circle cx="200" cy="160" r="50" fill="url(#glowGrad)" opacity="0.3"/>
+  
+  <!-- Mobile Device -->
+  <rect x="50" y="50" width="40" height="70" fill="url(#deviceGrad)" rx="8"/>
+  <rect x="55" y="60" width="30" height="45" fill="#1f2937" rx="3"/>
+  <circle cx="70" cy="110" r="3" fill="#374151"/>
+  
+  <!-- Laptop -->
+  <rect x="300" y="80" width="70" height="45" fill="url(#deviceGrad)" rx="5"/>
+  <rect x="305" y="85" width="60" height="35" fill="#1f2937" rx="3"/>
+  <rect x="310" y="125" width="50" height="8" fill="#374151" rx="4"/>
+  
+  <!-- Tablet -->
+  <rect x="80" y="200" width="50" height="70" fill="url(#deviceGrad)" rx="8"/>
+  <rect x="85" y="210" width="40" height="50" fill="#1f2937" rx="3"/>
+  <circle cx="105" cy="270" r="4" fill="#374151"/>
+  
+  <!-- Desktop -->
+  <rect x="280" y="180" width="80" height="50" fill="url(#deviceGrad)" rx="5"/>
+  <rect x="285" y="185" width="70" height="40" fill="#1f2937" rx="3"/>
+  <rect x="310" y="230" width="20" height="15" fill="#374151" rx="2"/>
+  <rect x="300" y="245" width="40" height="5" fill="#374151" rx="2"/>
+  
+  <!-- API Connection Lines -->
+  <!-- Mobile to Server -->
+  <path d="M90 85 Q135 100 170 140" stroke="#10b981" stroke-width="3" fill="none" opacity="0.8">
+    <animate attributeName="stroke-dasharray" values="0,100;20,80;0,100" dur="2s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Laptop to Server -->
+  <path d="M300 102 Q250 110 230 140" stroke="#3b82f6" stroke-width="3" fill="none" opacity="0.8">
+    <animate attributeName="stroke-dasharray" values="0,100;20,80;0,100" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Tablet to Server -->
+  <path d="M130 235 Q150 200 170 180" stroke="#f59e0b" stroke-width="3" fill="none" opacity="0.8">
+    <animate attributeName="stroke-dasharray" values="0,100;20,80;0,100" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Desktop to Server -->
+  <path d="M280 205 Q240 190 230 170" stroke="#ef4444" stroke-width="3" fill="none" opacity="0.8">
+    <animate attributeName="stroke-dasharray" values="0,100;20,80;0,100" dur="2.2s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Data Packets -->
+  <circle cx="120" cy="92" r="4" fill="#10b981">
+    <animateMotion dur="2s" repeatCount="indefinite">
+      <path d="M0,0 Q45,15 80,55"/>
+    </animateMotion>
+  </circle>
+  
+  <circle cx="270" cy="106" r="4" fill="#3b82f6">
+    <animateMotion dur="2.5s" repeatCount="indefinite">
+      <path d="M0,0 Q-20,8 -40,38"/>
+    </animateMotion>
+  </circle>
+  
+  <circle cx="150" cy="217" r="4" fill="#f59e0b">
+    <animateMotion dur="1.8s" repeatCount="indefinite">
+      <path d="M0,0 Q20,-35 40,-55"/>
+    </animateMotion>
+  </circle>
+  
+  <!-- API Text -->
+  <text x="200" y="40" text-anchor="middle" fill="#10b981" font-family="Arial, sans-serif" font-size="18" font-weight="bold">API</text>
+  <text x="200" y="280" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="12">Integration</text>
+  
+  <!-- Status Indicators -->
+  <circle cx="30" cy="30" r="5" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="40" y="35" fill="#10b981" font-family="Arial, sans-serif" font-size="10">Connected</text>
+  
+  <!-- Network Nodes -->
+  <circle cx="150" cy="80" r="3" fill="#8b5cf6" opacity="0.6"/>
+  <circle cx="250" cy="120" r="3" fill="#8b5cf6" opacity="0.6"/>
+  <circle cx="180" cy="250" r="3" fill="#8b5cf6" opacity="0.6"/>
+  <circle cx="320" cy="150" r="3" fill="#8b5cf6" opacity="0.6"/>
+</svg>

@@ -1,0 +1,158 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dbeafe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#93c5fd;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="carGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc2626;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="carGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#6b7280;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#374151;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1f2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#111827;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGrad)"/>
+  
+  <!-- Road -->
+  <rect x="0" y="200" width="400" height="60" fill="url(#roadGrad)"/>
+  
+  <!-- Road Lines -->
+  <rect x="0" y="225" width="50" height="4" fill="white"/>
+  <rect x="70" y="225" width="50" height="4" fill="white"/>
+  <rect x="140" y="225" width="50" height="4" fill="white"/>
+  <rect x="210" y="225" width="50" height="4" fill="white"/>
+  <rect x="280" y="225" width="50" height="4" fill="white"/>
+  <rect x="350" y="225" width="50" height="4" fill="white"/>
+  
+  <!-- Car 1 (Red) -->
+  <ellipse cx="120" cy="240" rx="25" ry="8" fill="#374151" opacity="0.3"/>
+  <rect x="95" y="220" width="50" height="20" fill="url(#carGrad1)" rx="10"/>
+  <rect x="100" y="210" width="40" height="15" fill="url(#carGrad1)" rx="8"/>
+  
+  <!-- Car 1 Windows -->
+  <rect x="105" y="212" width="12" height="8" fill="#60a5fa" opacity="0.7" rx="2"/>
+  <rect x="123" y="212" width="12" height="8" fill="#60a5fa" opacity="0.7" rx="2"/>
+  
+  <!-- Car 1 Wheels -->
+  <circle cx="105" cy="240" r="6" fill="#1f2937"/>
+  <circle cx="135" cy="240" r="6" fill="#1f2937"/>
+  <circle cx="105" cy="240" r="3" fill="#9ca3af"/>
+  <circle cx="135" cy="240" r="3" fill="#9ca3af"/>
+  
+  <!-- Car 2 (Blue) -->
+  <ellipse cx="280" cy="240" rx="25" ry="8" fill="#374151" opacity="0.3"/>
+  <rect x="255" y="220" width="50" height="20" fill="url(#carGrad2)" rx="10"/>
+  <rect x="260" y="210" width="40" height="15" fill="url(#carGrad2)" rx="8"/>
+  
+  <!-- Car 2 Windows -->
+  <rect x="265" y="212" width="12" height="8" fill="#60a5fa" opacity="0.7" rx="2"/>
+  <rect x="283" y="212" width="12" height="8" fill="#60a5fa" opacity="0.7" rx="2"/>
+  
+  <!-- Car 2 Wheels -->
+  <circle cx="265" cy="240" r="6" fill="#1f2937"/>
+  <circle cx="295" cy="240" r="6" fill="#1f2937"/>
+  <circle cx="265" cy="240" r="3" fill="#9ca3af"/>
+  <circle cx="295" cy="240" r="3" fill="#9ca3af"/>
+  
+  <!-- Mobile App Interface -->
+  <rect x="50" y="50" width="120" height="140" fill="url(#phoneGrad)" rx="15"/>
+  <rect x="60" y="60" width="100" height="120" fill="#f8fafc" rx="8"/>
+  
+  <!-- App Header -->
+  <rect x="65" y="65" width="90" height="20" fill="#3b82f6" rx="3"/>
+  <text x="110" y="77" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Car Rentals</text>
+  
+  <!-- Search Bar -->
+  <rect x="70" y="95" width="80" height="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="6"/>
+  <text x="75" y="103" fill="#6b7280" font-family="Arial, sans-serif" font-size="7">Search location...</text>
+  <circle cx="145" cy="101" r="4" fill="#3b82f6"/>
+  <path d="M143 99 L145 101 L147 99" stroke="white" stroke-width="1" fill="none"/>
+  
+  <!-- Car Cards in App -->
+  <rect x="70" y="115" width="80" height="25" fill="white" stroke="#e5e7eb" stroke-width="1" rx="3"/>
+  <rect x="75" y="120" width="15" height="8" fill="#ef4444" rx="2"/>
+  <text x="95" y="125" fill="#1f2937" font-family="Arial, sans-serif" font-size="6" font-weight="bold">Sedan</text>
+  <text x="95" y="132" fill="#6b7280" font-family="Arial, sans-serif" font-size="5">₹500/day</text>
+  <rect x="130" y="125" width="15" height="6" fill="#10b981" rx="3"/>
+  <text x="137" y="129" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="4">BOOK</text>
+  
+  <rect x="70" y="145" width="80" height="25" fill="white" stroke="#e5e7eb" stroke-width="1" rx="3"/>
+  <rect x="75" y="150" width="15" height="8" fill="#3b82f6" rx="2"/>
+  <text x="95" y="155" fill="#1f2937" font-family="Arial, sans-serif" font-size="6" font-weight="bold">SUV</text>
+  <text x="95" y="162" fill="#6b7280" font-family="Arial, sans-serif" font-size="5">₹800/day</text>
+  <rect x="130" y="155" width="15" height="6" fill="#10b981" rx="3"/>
+  <text x="137" y="159" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="4">BOOK</text>
+  
+  <!-- Rental Office Building -->
+  <rect x="250" y="120" width="80" height="80" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" rx="5"/>
+  <rect x="255" y="125" width="70" height="15" fill="#3b82f6" rx="3"/>
+  <text x="290" y="135" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">RENT-A-CAR</text>
+  
+  <!-- Building Windows -->
+  <rect x="260" y="150" width="12" height="15" fill="#60a5fa" opacity="0.7" rx="2"/>
+  <rect x="278" y="150" width="12" height="15" fill="#60a5fa" opacity="0.7" rx="2"/>
+  <rect x="296" y="150" width="12" height="15" fill="#60a5fa" opacity="0.7" rx="2"/>
+  <rect x="314" y="150" width="12" height="15" fill="#60a5fa" opacity="0.7" rx="2"/>
+  
+  <rect x="260" y="170" width="12" height="15" fill="#60a5fa" opacity="0.7" rx="2"/>
+  <rect x="278" y="170" width="12" height="15" fill="#60a5fa" opacity="0.7" rx="2"/>
+  <rect x="296" y="170" width="12" height="15" fill="#60a5fa" opacity="0.7" rx="2"/>
+  <rect x="314" y="170" width="12" height="15" fill="#60a5fa" opacity="0.7" rx="2"/>
+  
+  <!-- Building Door -->
+  <rect x="285" y="185" width="20" height="15" fill="#1f2937" rx="2"/>
+  
+  <!-- Key Icon -->
+  <circle cx="200" cy="80" r="8" fill="#f59e0b"/>
+  <rect x="205" y="75" width="12" height="4" fill="#f59e0b" rx="2"/>
+  <rect x="212" y="72" width="3" height="3" fill="#f59e0b"/>
+  <rect x="212" y="77" width="3" height="3" fill="#f59e0b"/>
+  
+  <!-- Calendar Icon -->
+  <rect x="350" y="60" width="30" height="25" fill="white" stroke="#cbd5e1" stroke-width="1" rx="3"/>
+  <rect x="355" y="65" width="20" height="5" fill="#ef4444" rx="1"/>
+  <text x="365" y="77" text-anchor="middle" fill="#1f2937" font-family="Arial, sans-serif" font-size="8" font-weight="bold">15</text>
+  <text x="365" y="85" text-anchor="middle" fill="#6b7280" font-family="Arial, sans-serif" font-size="5">JAN</text>
+  
+  <!-- Location Pin -->
+  <circle cx="30" cy="120" r="8" fill="#ef4444"/>
+  <circle cx="30" cy="117" r="3" fill="white"/>
+  <polygon points="30,128 26,120 34,120" fill="#ef4444"/>
+  
+  <!-- Dollar Sign -->
+  <text x="350" y="120" fill="#10b981" font-family="Arial, sans-serif" font-size="20" font-weight="bold">$</text>
+  
+  <!-- Speed Lines (Motion) -->
+  <line x1="80" y1="215" x2="90" y2="215" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+  <line x1="85" y1="220" x2="95" y2="220" stroke="#ffffff" stroke-width="2" opacity="0.4"/>
+  <line x1="240" y1="215" x2="250" y2="215" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+  <line x1="245" y1="220" x2="255" y2="220" stroke="#ffffff" stroke-width="2" opacity="0.4"/>
+  
+  <!-- Rating Stars -->
+  <polygon points="200,40 202,46 208,46 203,50 205,56 200,52 195,56 197,50 192,46 198,46" fill="#fbbf24"/>
+  <polygon points="215,40 217,46 223,46 218,50 220,56 215,52 210,56 212,50 207,46 213,46" fill="#fbbf24"/>
+  <polygon points="230,40 232,46 238,46 233,50 235,56 230,52 225,56 227,50 222,46 228,46" fill="#fbbf24"/>
+  <polygon points="245,40 247,46 253,46 248,50 250,56 245,52 240,56 242,50 237,46 243,46" fill="#fbbf24"/>
+  <polygon points="260,40 262,46 268,46 263,50 265,56 260,52 255,56 257,50 252,46 258,46" fill="#e5e7eb"/>
+  
+  <!-- Clouds -->
+  <circle cx="80" cy="30" r="8" fill="white" opacity="0.8"/>
+  <circle cx="90" cy="25" r="12" fill="white" opacity="0.8"/>
+  <circle cx="100" cy="30" r="8" fill="white" opacity="0.8"/>
+  
+  <circle cx="320" cy="25" r="6" fill="white" opacity="0.8"/>
+  <circle cx="330" cy="20" r="10" fill="white" opacity="0.8"/>
+  <circle cx="340" cy="25" r="6" fill="white" opacity="0.8"/>
+</svg>

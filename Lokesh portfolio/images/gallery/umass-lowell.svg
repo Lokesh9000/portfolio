@@ -1,0 +1,72 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="buildingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e2e8f0;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="roofGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#991b1b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky Background -->
+  <rect width="400" height="300" fill="url(#skyGrad)"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="220" width="400" height="80" fill="#10b981"/>
+  
+  <!-- Main Building -->
+  <rect x="100" y="120" width="200" height="100" fill="url(#buildingGrad)" stroke="#cbd5e1" stroke-width="2"/>
+  
+  <!-- Roof -->
+  <polygon points="90,120 210,80 330,120" fill="url(#roofGrad)"/>
+  
+  <!-- Windows -->
+  <rect x="120" y="140" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="150" y="140" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="180" y="140" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="210" y="140" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="240" y="140" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="270" y="140" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  
+  <rect x="120" y="180" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="150" y="180" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="180" y="180" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="210" y="180" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="240" y="180" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  <rect x="270" y="180" width="20" height="25" fill="#3b82f6" opacity="0.8"/>
+  
+  <!-- Door -->
+  <rect x="190" y="190" width="20" height="30" fill="#8b5cf6"/>
+  
+  <!-- Flag Pole -->
+  <rect x="50" y="100" width="3" height="120" fill="#6b7280"/>
+  
+  <!-- Flag -->
+  <rect x="53" y="100" width="30" height="20" fill="#dc2626"/>
+  <rect x="53" y="110" width="30" height="10" fill="#ffffff"/>
+  
+  <!-- Trees -->
+  <circle cx="350" cy="180" r="25" fill="#059669"/>
+  <rect x="345" y="180" width="10" height="40" fill="#92400e"/>
+  
+  <circle cx="30" cy="190" r="20" fill="#059669"/>
+  <rect x="26" y="190" width="8" height="30" fill="#92400e"/>
+  
+  <!-- Clouds -->
+  <circle cx="80" cy="50" r="15" fill="white" opacity="0.8"/>
+  <circle cx="95" cy="45" r="20" fill="white" opacity="0.8"/>
+  <circle cx="110" cy="50" r="15" fill="white" opacity="0.8"/>
+  
+  <circle cx="300" cy="40" r="12" fill="white" opacity="0.8"/>
+  <circle cx="315" cy="35" r="18" fill="white" opacity="0.8"/>
+  <circle cx="330" cy="40" r="12" fill="white" opacity="0.8"/>
+  
+  <!-- University Text -->
+  <text x="200" y="250" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">UMass Lowell</text>
+</svg>

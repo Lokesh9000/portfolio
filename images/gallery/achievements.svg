@@ -1,0 +1,129 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="trophyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fcd34d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e5e7eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9ca3af;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bronzeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ea580c;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#bgGrad)"/>
+  
+  <!-- Podium -->
+  <rect x="120" y="200" width="60" height="80" fill="#6b7280" rx="5"/>
+  <rect x="60" y="220" width="60" height="60" fill="#9ca3af" rx="5"/>
+  <rect x="180" y="240" width="60" height="40" fill="#d1d5db" rx="5"/>
+  
+  <!-- Podium Numbers -->
+  <text x="150" y="245" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="bold">1</text>
+  <text x="90" y="255" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="bold">2</text>
+  <text x="210" y="265" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="bold">3</text>
+  
+  <!-- Main Trophy -->
+  <circle cx="150" cy="160" r="30" fill="url(#glowGrad)" opacity="0.4"/>
+  <rect x="140" y="180" width="20" height="20" fill="url(#trophyGrad)" rx="3"/>
+  <ellipse cx="150" cy="170" rx="15" ry="10" fill="url(#trophyGrad)"/>
+  <path d="M135 165 Q135 155 145 155 L155 155 Q165 155 165 165" fill="url(#trophyGrad)"/>
+  <rect x="125" y="160" width="8" height="15" fill="url(#trophyGrad)" rx="4"/>
+  <rect x="167" y="160" width="8" height="15" fill="url(#trophyGrad)" rx="4"/>
+  
+  <!-- Trophy Shine -->
+  <ellipse cx="145" cy="165" rx="3" ry="6" fill="#fef3c7" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;0.4;0.8" dur="2s" repeatCount="indefinite"/>
+  </ellipse>
+  
+  <!-- Gold Medal -->
+  <circle cx="90" cy="180" r="15" fill="url(#goldGrad)"/>
+  <circle cx="90" cy="180" r="10" fill="#f59e0b"/>
+  <text x="90" y="185" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">1</text>
+  <rect x="88" y="155" width="4" height="25" fill="#dc2626"/>
+  
+  <!-- Silver Medal -->
+  <circle cx="210" cy="200" r="12" fill="url(#silverGrad)"/>
+  <circle cx="210" cy="200" r="8" fill="#9ca3af"/>
+  <text x="210" y="205" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="bold">2</text>
+  <rect x="208" y="180" width="4" height="20" fill="#dc2626"/>
+  
+  <!-- Bronze Medal -->
+  <circle cx="270" cy="210" r="10" fill="url(#bronzeGrad)"/>
+  <circle cx="270" cy="210" r="7" fill="#ea580c"/>
+  <text x="270" y="214" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">3</text>
+  <rect x="268" y="195" width="4" height="15" fill="#dc2626"/>
+  
+  <!-- Stars -->
+  <polygon points="50,60 52,66 58,66 53,70 55,76 50,72 45,76 47,70 42,66 48,66" fill="#fbbf24">
+    <animate attributeName="opacity" values="1;0.5;1" dur="1.5s" repeatCount="indefinite"/>
+  </polygon>
+  <polygon points="320,50 322,56 328,56 323,60 325,66 320,62 315,66 317,60 312,56 318,56" fill="#fbbf24">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+  </polygon>
+  <polygon points="350,100 352,106 358,106 353,110 355,116 350,112 345,116 347,110 342,106 348,106" fill="#fbbf24">
+    <animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite"/>
+  </polygon>
+  <polygon points="30,120 32,126 38,126 33,130 35,136 30,132 25,136 27,130 22,126 28,126" fill="#fbbf24">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite"/>
+  </polygon>
+  
+  <!-- Certificate -->
+  <rect x="280" y="120" width="80" height="60" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" rx="5"/>
+  <rect x="285" y="125" width="70" height="8" fill="#3b82f6" rx="2"/>
+  <line x1="290" y1="140" x2="350" y2="140" stroke="#64748b" stroke-width="1"/>
+  <line x1="290" y1="150" x2="340" y2="150" stroke="#64748b" stroke-width="1"/>
+  <line x1="290" y1="160" x2="345" y2="160" stroke="#64748b" stroke-width="1"/>
+  <circle cx="340" cy="170" r="8" fill="#fbbf24"/>
+  
+  <!-- Achievement Badge -->
+  <circle cx="60" cy="150" r="20" fill="#8b5cf6"/>
+  <polygon points="60,135 65,145 75,145 67,152 70,162 60,157 50,162 53,152 45,145 55,145" fill="#fbbf24"/>
+  
+  <!-- Confetti -->
+  <rect x="100" y="80" width="4" height="4" fill="#ef4444" transform="rotate(45 102 82)">
+    <animate attributeName="y" values="80;90;80" dur="2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="250" y="70" width="4" height="4" fill="#10b981" transform="rotate(30 252 72)">
+    <animate attributeName="y" values="70;80;70" dur="1.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="180" y="60" width="4" height="4" fill="#3b82f6" transform="rotate(60 182 62)">
+    <animate attributeName="y" values="60;70;60" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="300" y="90" width="4" height="4" fill="#f59e0b" transform="rotate(15 302 92)">
+    <animate attributeName="y" values="90;100;90" dur="1.5s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Success Text -->
+  <text x="200" y="40" text-anchor="middle" fill="#92400e" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Achievements</text>
+  
+  <!-- Sparkles -->
+  <circle cx="120" cy="100" r="2" fill="#fbbf24">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="280" cy="80" r="2" fill="#fbbf24">
+    <animate attributeName="opacity" values="0;1;0" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="160" cy="90" r="2" fill="#fbbf24">
+    <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="240" cy="110" r="2" fill="#fbbf24">
+    <animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
